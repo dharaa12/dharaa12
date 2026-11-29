@@ -15,7 +15,8 @@ GreenRoute · live	Maps app that rewards low-carbon route choices with climate p
 Red Wine Quality Prediction	Regression model predicting wine quality from chemical properties	Solo project
 
 🛠️ Toolkit
-Product: user research, PRDs, roadmapping, sprint planning, metrics definition Data / ML: Python, pandas, scikit-learn, XGBoost, SHAP, Jupyter Build: JavaScript, React, Next.js, FastAPI, Supabase, Git
+Product: user research, PRDs, roadmapping, sprint planning, metrics definition 
+Data / ML: Python, pandas, scikit-learn, XGBoost, SHAP, Jupyter Build: JavaScript, React, Next.js, FastAPI, Supabase, Git
 
 📊 GitHub stats
  
