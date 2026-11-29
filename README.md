@@ -9,7 +9,7 @@
 **dd572@njit.edu**
 
 ## What I'm looking for
-Product Management internships and new-grad roles where a technical background helps me work closely with engineering and data teams.
+Product Management new-grad roles where a technical background helps me work closely with engineering and data teams.
 
 ## Featured work
 
@@ -21,7 +21,7 @@ Product Management internships and new-grad roles where a technical background h
 | [**Red Wine Quality Prediction**](https://github.com/dharaa12/Red-Wine-Quality-ML-Project) | Regression model predicting wine quality from chemical properties | Solo project |
 
 ## Toolkit
-**Product:** user research, PRDs, roadmapping, sprint planning, metrics definition
+**Product:** User research, PRDs, Roadmapping, Sprint planning, Metrics definition
 
 **Data / ML:** Python, pandas, scikit-learn, XGBoost, SHAP, Jupyter
 
