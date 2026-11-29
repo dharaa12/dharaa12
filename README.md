@@ -6,7 +6,6 @@
 [![Email](https://img.shields.io/badge/Email-dd572%40njit.edu-D14836?logo=maildotru&logoColor=white)](mailto:dd572@njit.edu)
 [![Portfolio](https://img.shields.io/badge/Portfolio-dharaa12.github.io-222222?logo=githubpages&logoColor=white)](https://dharaa12.github.io/portfolio/)
 
-**dd572@njit.edu**
 
 ## What I'm looking for
 Product Management new-grad roles where a technical background helps me work closely with engineering and data teams.
