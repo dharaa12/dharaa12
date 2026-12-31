@@ -3,7 +3,7 @@
 **Aspiring Product Manager with a technical edge.** I'm a computer science student at NJIT with hands-on machine learning and full-stack experience. I use that technical fluency to turn messy problems into products people actually use: understanding users, scoping the problem, defining what success looks like, and shipping it alongside engineers.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dharaa--lnu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dharaa-lnu)
-[![Email](https://img.shields.io/badge/Email-dd572%40njit.edu-D14836?logo=maildotru&logoColor=white)](mailto:dharaa.b.lnu@gmail.com)
+[![Email](https://img.shields.io/badge/Email-dharaa.lnu%40gmail.com-D14836?logo=maildotru&logoColor=white)](mailto:dharaa.lnu@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-dharaa12.github.io-222222?logo=githubpages&logoColor=white)](https://dharaa12.github.io/portfolio/)
 
 
